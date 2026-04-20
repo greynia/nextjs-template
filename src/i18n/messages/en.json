@@ -1,0 +1,187 @@
+{
+  "Common": {
+    "Button": {
+      "Submit": "Submit",
+      "Cancel": "Cancel",
+      "Delete": "Delete",
+      "Edit": "Edit",
+      "Search": "Search",
+      "Clear": "Clear"
+    },
+    "Notification": {
+      "ServerError": "Server Error",
+      "NetworkError": "Network connection failed. Please check your network.",
+      "LoginSuccess": "Signed in successfully",
+      "LogoutSuccess": "Signed out",
+      "Forbidden": "You don't have permission to perform this action"
+    }
+  },
+  "Auth": {
+    "Login": {
+      "Title": "App",
+      "Subtitle": "Sign in to continue",
+      "Email": "Email",
+      "Password": "Password",
+      "EmailPlaceholder": "name@company.com",
+      "Submit": "Sign in",
+      "Loading": "Signing in...",
+      "Errors": {
+        "EmailRequired": "Email is required",
+        "EmailInvalid": "Please enter a valid email address",
+        "PasswordRequired": "Password is required",
+        "PasswordTooShort": "Password must be at least 8 characters"
+      }
+    }
+  },
+  "Home": {
+    "Welcome": "Welcome back",
+    "Placeholder": "Dashboard placeholder"
+  },
+  "Sidebar": {
+    "Supplier": "Suppliers",
+    "Task": "Tasks"
+  },
+  "Header": {
+    "OpenSidebar": "Open sidebar",
+    "SignOut": "Sign out",
+    "Role": {
+      "ADMIN": "Administrator",
+      "USER": "User"
+    }
+  },
+  "Error": {
+    "INVALID_CREDENTIALS": "Invalid email or password",
+    "UNAUTHORIZED": "Please sign in first",
+    "FORBIDDEN": "Access denied",
+    "INTERNAL_SERVER_ERROR": "An unexpected error occurred. Please try again later.",
+    "Default": "Operation failed"
+  },
+  "NotFound": {
+    "Title": "Page not found",
+    "Description": "This page doesn't exist or the link is broken.",
+    "BackHome": "Back to home"
+  },
+  "Supplier": {
+    "Status": {
+      "ACTIVE": "Active",
+      "INACTIVE": "Inactive"
+    },
+    "Mutation": {
+      "CreateSuccess": "Supplier created",
+      "UpdateSuccess": "Supplier updated",
+      "DeleteSuccess": "Supplier deleted"
+    },
+    "List": {
+      "Title": "Supplier Management",
+      "New": "New Supplier",
+      "SearchPlaceholder": "Search name / code",
+      "StatusAll": "All Status",
+      "Empty": "No suppliers found",
+      "Loading": "Loading...",
+      "Error": "Failed to load",
+      "DeleteConfirm": "Delete this supplier?",
+      "Table": {
+        "Code": "Code",
+        "Name": "Name",
+        "Email": "Contact Email",
+        "Status": "Status",
+        "Actions": "Actions",
+        "Edit": "Edit",
+        "Delete": "Delete"
+      },
+      "Pagination": {
+        "Prev": "Previous",
+        "Next": "Next"
+      }
+    },
+    "Detail": {
+      "NotFound": "Supplier not found",
+      "Loading": "Loading...",
+      "Edit": "Edit",
+      "Back": "Back to list",
+      "Fields": {
+        "Code": "Code",
+        "Email": "Contact Email",
+        "Status": "Status"
+      }
+    },
+    "Form": {
+      "TitleNew": "New Supplier",
+      "TitleEdit": "Edit Supplier — {name}",
+      "Save": "Save",
+      "Saving": "Saving...",
+      "Cancel": "Cancel",
+      "DirtyConfirm": "You have unsaved changes. Leave anyway?",
+      "Loading": "Loading...",
+      "NotFound": "Supplier not found",
+      "Fields": {
+        "Code": "Code",
+        "Name": "Name",
+        "Email": "Contact Email"
+      },
+      "Errors": {
+        "CodeRequired": "Code is required",
+        "NameRequired": "Name is required",
+        "EmailRequired": "Email is required",
+        "EmailInvalid": "Please enter a valid email address"
+      }
+    }
+  },
+  "Task": {
+    "Status": {
+      "TODO": "To Do",
+      "IN_PROGRESS": "In Progress",
+      "DONE": "Done",
+      "CANCELLED": "Cancelled"
+    },
+    "Mutation": {
+      "CreateSuccess": "Task created",
+      "StartSuccess": "Task started",
+      "CompleteSuccess": "Task completed",
+      "CancelSuccess": "Task cancelled",
+      "AssignSuccess": "Task assigned"
+    },
+    "List": {
+      "Title": "Tasks",
+      "New": "New Task",
+      "Empty": "No tasks found",
+      "Loading": "Loading...",
+      "Error": "Failed to load",
+      "Table": {
+        "Title": "Title",
+        "Status": "Status",
+        "Assignee": "Assignee",
+        "CreatedBy": "Created By",
+        "Actions": "Actions",
+        "Unassigned": "Unassigned",
+        "AssignPlaceholder": "Assign to..."
+      },
+      "Actions": {
+        "Start": "Start",
+        "Complete": "Complete",
+        "Cancel": "Cancel"
+      },
+      "Pagination": {
+        "Prev": "Previous",
+        "Next": "Next"
+      }
+    },
+    "Form": {
+      "TitleNew": "New Task",
+      "Save": "Save",
+      "Saving": "Saving...",
+      "Cancel": "Cancel",
+      "Fields": {
+        "Title": "Title",
+        "Description": "Description",
+        "Assignee": "Assignee",
+        "AssigneePlaceholder": "Select assignee (optional)"
+      },
+      "Errors": {
+        "TitleRequired": "Title is required",
+        "TitleTooLong": "Title must be 200 characters or fewer",
+        "DescriptionTooLong": "Description must be 5000 characters or fewer"
+      }
+    }
+  }
+}

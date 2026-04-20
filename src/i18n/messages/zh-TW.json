@@ -1,0 +1,187 @@
+{
+  "Common": {
+    "Button": {
+      "Submit": "送出",
+      "Cancel": "取消",
+      "Delete": "刪除",
+      "Edit": "修改",
+      "Search": "搜尋",
+      "Clear": "清除"
+    },
+    "Notification": {
+      "ServerError": "伺服器錯誤",
+      "NetworkError": "網路連線失敗，請確認網路狀態",
+      "LoginSuccess": "登入成功",
+      "LogoutSuccess": "已登出",
+      "Forbidden": "您沒有權限執行此操作"
+    }
+  },
+  "Auth": {
+    "Login": {
+      "Title": "App",
+      "Subtitle": "登入以繼續",
+      "Email": "電子郵件",
+      "Password": "密碼",
+      "EmailPlaceholder": "name@company.com",
+      "Submit": "登入",
+      "Loading": "登入中...",
+      "Errors": {
+        "EmailRequired": "請輸入電子郵件",
+        "EmailInvalid": "電子郵件格式不正確",
+        "PasswordRequired": "請輸入密碼",
+        "PasswordTooShort": "密碼至少需 8 個字元"
+      }
+    }
+  },
+  "Home": {
+    "Welcome": "歡迎回來",
+    "Placeholder": "儀表板建置中"
+  },
+  "Sidebar": {
+    "Supplier": "供應商管理",
+    "Task": "工作任務"
+  },
+  "Header": {
+    "OpenSidebar": "開啟側邊欄",
+    "SignOut": "登出",
+    "Role": {
+      "ADMIN": "系統管理員",
+      "USER": "使用者"
+    }
+  },
+  "Error": {
+    "INVALID_CREDENTIALS": "帳號或密碼錯誤",
+    "UNAUTHORIZED": "請先登入",
+    "FORBIDDEN": "存取遭拒",
+    "INTERNAL_SERVER_ERROR": "系統發生錯誤，請稍後再試",
+    "Default": "操作失敗"
+  },
+  "NotFound": {
+    "Title": "找不到頁面",
+    "Description": "這個頁面不存在，或是連結已失效。",
+    "BackHome": "回首頁"
+  },
+  "Supplier": {
+    "Status": {
+      "ACTIVE": "啟用",
+      "INACTIVE": "停用"
+    },
+    "Mutation": {
+      "CreateSuccess": "新增成功",
+      "UpdateSuccess": "更新成功",
+      "DeleteSuccess": "刪除成功"
+    },
+    "List": {
+      "Title": "供應商管理",
+      "New": "新增供應商",
+      "SearchPlaceholder": "搜尋名稱/代碼",
+      "StatusAll": "全部狀態",
+      "Empty": "目前無供應商資料",
+      "Loading": "載入中...",
+      "Error": "載入失敗",
+      "DeleteConfirm": "確定刪除此供應商？",
+      "Table": {
+        "Code": "代碼",
+        "Name": "名稱",
+        "Email": "聯絡信箱",
+        "Status": "狀態",
+        "Actions": "操作",
+        "Edit": "編輯",
+        "Delete": "刪除"
+      },
+      "Pagination": {
+        "Prev": "上一頁",
+        "Next": "下一頁"
+      }
+    },
+    "Detail": {
+      "NotFound": "找不到供應商",
+      "Loading": "載入中...",
+      "Edit": "編輯",
+      "Back": "返回列表",
+      "Fields": {
+        "Code": "代碼",
+        "Email": "聯絡信箱",
+        "Status": "狀態"
+      }
+    },
+    "Form": {
+      "TitleNew": "新增供應商",
+      "TitleEdit": "編輯供應商 — {name}",
+      "Save": "儲存",
+      "Saving": "儲存中...",
+      "Cancel": "取消",
+      "DirtyConfirm": "有未儲存的變更，確定離開？",
+      "Loading": "載入中...",
+      "NotFound": "找不到供應商",
+      "Fields": {
+        "Code": "代碼",
+        "Name": "名稱",
+        "Email": "聯絡信箱"
+      },
+      "Errors": {
+        "CodeRequired": "請輸入代碼",
+        "NameRequired": "請輸入名稱",
+        "EmailRequired": "請輸入聯絡信箱",
+        "EmailInvalid": "聯絡信箱格式不正確"
+      }
+    }
+  },
+  "Task": {
+    "Status": {
+      "TODO": "待處理",
+      "IN_PROGRESS": "進行中",
+      "DONE": "已完成",
+      "CANCELLED": "已取消"
+    },
+    "Mutation": {
+      "CreateSuccess": "新增成功",
+      "StartSuccess": "任務已開始",
+      "CompleteSuccess": "任務已完成",
+      "CancelSuccess": "任務已取消",
+      "AssignSuccess": "指派成功"
+    },
+    "List": {
+      "Title": "工作任務",
+      "New": "新增任務",
+      "Empty": "目前無任務資料",
+      "Loading": "載入中...",
+      "Error": "載入失敗",
+      "Table": {
+        "Title": "標題",
+        "Status": "狀態",
+        "Assignee": "負責人",
+        "CreatedBy": "建立者",
+        "Actions": "操作",
+        "Unassigned": "未指派",
+        "AssignPlaceholder": "指派給..."
+      },
+      "Actions": {
+        "Start": "開始",
+        "Complete": "完成",
+        "Cancel": "取消"
+      },
+      "Pagination": {
+        "Prev": "上一頁",
+        "Next": "下一頁"
+      }
+    },
+    "Form": {
+      "TitleNew": "新增任務",
+      "Save": "儲存",
+      "Saving": "儲存中...",
+      "Cancel": "取消",
+      "Fields": {
+        "Title": "標題",
+        "Description": "描述",
+        "Assignee": "負責人",
+        "AssigneePlaceholder": "選擇負責人（選填）"
+      },
+      "Errors": {
+        "TitleRequired": "請輸入標題",
+        "TitleTooLong": "標題不得超過 200 字",
+        "DescriptionTooLong": "描述不得超過 5000 字"
+      }
+    }
+  }
+}
